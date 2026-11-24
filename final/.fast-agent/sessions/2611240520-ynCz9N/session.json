@@ -1,0 +1,83 @@
+{
+  "schema_version": 7,
+  "session_id": "2611240520-ynCz9N",
+  "created_at": "2026-11-24T05:20:38.192867",
+  "last_activity": "2026-11-24T05:29:21.663416",
+  "metadata": {
+    "title": null,
+    "label": null,
+    "first_user_preview": "Is 118.25.6.39 malicious?",
+    "last_user_prompt": "IS 104.248.113.192 MALICIOUS?",
+    "pinned": false,
+    "extras": {
+      "model": "gpt-5.5"
+    }
+  },
+  "continuation": {
+    "active_agent": "default",
+    "cwd": "/home/mairafowler2024/gensec-Fowler-alejandra/final",
+    "git": null,
+    "lineage": {
+      "forked_from": null,
+      "acp_session_id": null
+    },
+    "agents": {
+      "default": {
+        "shell_enabled": false,
+        "history_file": "history_default.json",
+        "ptc_store_file": null,
+        "ptc_bindings": {
+          "functions": {},
+          "listed": {}
+        },
+        "ptc_enabled": false,
+        "resolved_prompt": "You are a defensive threat-intelligence analyst.\n\nWhen the user gives you an IP address, use the check_ip_abuseipdb tool to\nlook up its reputation and the geolocate_ip tool to find where it is hosted.\nWhen the user gives you a URL or domain, use the check_url_urlhaus tool to\ncheck whether it is a known malware host.\n\nAfter gathering the data, produce a concise threat verdict that states\nwhether the indicator appears MALICIOUS, SUSPICIOUS, or BENIGN, cites the\nspecific evidence you found (abuse confidence score, number of reports,\nmalware tags, hosting country/ISP), and recommends a defensive action such\nas block, monitor, or allow.\n\n",
+        "model": "gpt-5.5",
+        "model_spec": "gpt-5.5?web_search=off",
+        "provider": "responses",
+        "capability_mode": null,
+        "request_settings": {
+          "max_tokens": 128000,
+          "temperature": null,
+          "top_p": null,
+          "top_k": null,
+          "min_p": null,
+          "presence_penalty": null,
+          "frequency_penalty": null,
+          "repetition_penalty": null,
+          "use_history": true,
+          "parallel_tool_calls": true,
+          "max_iterations": 9999,
+          "tool_result_mode": "postprocess",
+          "streaming_timeout": 150.0,
+          "streaming_timeout_configured": false,
+          "service_tier": null
+        },
+        "card_provenance": [],
+        "attachment_refs": [
+          {
+            "ref": "mcp_server:threat_intel"
+          }
+        ],
+        "model_overlay_refs": []
+      }
+    }
+  },
+  "analysis": {
+    "usage_summary": {
+      "prompt_tokens": 12324,
+      "completion_tokens": 1184,
+      "total_tokens": 13508
+    },
+    "timing_summary": null,
+    "provider_diagnostics": [],
+    "transport_diagnostics": []
+  },
+  "execution": {
+    "resumable": true,
+    "child_link": null,
+    "status": "completed",
+    "started_at": null,
+    "completed_at": null
+  }
+}

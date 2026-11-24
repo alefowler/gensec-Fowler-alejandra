@@ -1,0 +1,194 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Is 118.25.6.39 malicious?"
+        }
+      ],
+      "is_template": false,
+      "timestamp": "2026-11-24T05:17:11.283630Z"
+    },
+    {
+      "role": "assistant",
+      "content": [],
+      "tool_calls": {
+        "call_b89e830605b6479bb0bc3a7b9c867e40": {
+          "method": "tools/call",
+          "params": {
+            "name": "threat_intel__check_ip_abuseipdb",
+            "arguments": {
+              "ip": "118.25.6.39"
+            }
+          }
+        },
+        "call_c4fe4b577231404c80ea81338f4a3698": {
+          "method": "tools/call",
+          "params": {
+            "name": "threat_intel__geolocate_ip",
+            "arguments": {
+              "ip": "118.25.6.39"
+            }
+          }
+        }
+      },
+      "channels": {
+        "openai-reasoning-encrypted": [
+          {
+            "type": "text",
+            "text": "{\"schema\":\"fast-agent.openai-responses.reasoning-replay\",\"version\":1,\"item\":{\"type\":\"reasoning\",\"id\":\"rs_0547813fbfd3d115016b051dd8f99887d08b6aefcaccf2358b\",\"summary\":[],\"encrypted_content\":\"gAAAAABrBR3Z-PuRj0ArK9g_hyhjudIF0iX7ZWdgiar3oCTTrmQzSeYh3FDRVRRGbi_wEFCaiN21FtR6hoUQ0thXmMArIAINU1kKSPiy1DORh7FPfBwROprt4AkNwpEnYUPjeJgwuLpCTXgw5zr6sYOdMYRpV9jcl6z-5_fDGN3qlvdnSIyMbwVfVNWJ3xRsCyWeXjCcUeDLn4ScTPonVtE1HZuWcQOMVEi_tQLdw_Q9WSsfkR4klc02vIB5YireylGn9cZgvoRrgQ8FQU0l2eSuNvKo80NTW9xHP2pquiehAV8PJlxvNZ-EBUqFVhVNuXIK21_DnxEyCqEcOXuictb70igz7mjwJRjKvozSeYpyHU2hslHiO2ol8Pb1sYwubVHlIjPJKh3qAraL95UskKbbp3zrhHu-YYZ69zaGy6aQw-fgGCquprq67b4mUueGxXJisPGcPAVRsE3iEhCGnU8vKaj0B1e1WJGzlL7Z8enORNIcrqoHEZae6anTL9IJhPqD2CXdirGslMQa20f3BrUU3EM-U-VADGZ5evo1NsAm82UXLslUBzy1PX_gHGkkacUK1W4f215bwqOS-JdlXYREjp7CE7CiXyIUeQm3gy6YaKK-Y9dbOSROx1MkthLqbxiyZcL2J1f9wOqUSXZW7bVQ94QK4-SMMgkdqVPFerkJWYrj-zuEQB5IcCiUxKzZRnge0tBnjWVuX3CTCZoZVbGFXWH5aFNIYefvtWMlaza_ExOCFAC5QKc5GBdGOVjwd6Wbi5JrfxqQCR--kysba400ghjCS4BzbJapLR3hl6D3t2Ac7qPNpqQFNAk3KfWs-07N8TbKMAW3ayaTEKJ-NHo-AwajEvOspp6RueoxLmvvwL55Glj6izEDlRQzG0c7tydFT3yfNNa75A7bDmnAmrmINI0B5CW-e4mUafSfP59k1yPsl8ehtdGJbFGlnmbJS-S2Ik3deKDhVF9O7kWKIkzUjatjVwharTXDidrGmuY86fOiM7FI9Rai3zgcAeHoNAGCc570bEPEh29GoLFTIZ8yUQzYCpsobpjNHJLApiRGgSPLRRr-b1MsATLNyNiJ0e16qwSn0nic_AX37mrp17FFmQCTSimbS8FLDjFYL7V23WqjKPWKQ6l-y5-LXGTsQCR7oIMMI1sK9UZ7M6fnUcmhTxqV0xNJSKB6cFS_ERCrvuoUfUgmy4KkDXUmAZPGCWdMrXZf8Zd8uzx8tUnohb4Ej8M1Mi6S8abk4L2IylDfm_fx9c8NxSqfsYkdbKGXdqTg47rN6lQFvy1prUM-wHUGJqXiEkU3EtQmHlFLktUkW3VZ1HW4VTLOmMCOb__N7jTHFY7RWnDAdrKZlX4e9CM4rxEUswMz9pBLUjBBGODhJ5xxRTp-C0yuc6rjdY9VHusmnqVGzBzzGd1l5jCBRQqc3dLnU9PpeFYL9GLcknl-tuKmtVgA9kznSYk8Ae4CbF1fTsA00gyJQW70zO7V5t5p8siq5dqf7XHlyLYU5Dw0Js3LOs4L5iKGuLGy-cfA2nnPoWKpT4AkuGgNaGufE2kmkx4qsTINEj-pfwjgbz-GU4YFujEVK6s2LQEFSl2bE4ohbe6R5uGQsfv6EFj0U-zw74-hGYAlJmo1Z3wH9w6cxLhjFlQwMxB0n-HequYHNXy3FbLcefsebhPkMoRNJ2YZa4DyOjMT98tRf_UUr3_runWl4yeUXfiq4O240BGUbN0n37jYYcLAJC-D4SGH6Y-va4H-MHTk9olzOuHupb2tgyLms53My58=\"}}"
+          }
+        ],
+        "openai-tool-call-metadata": [
+          {
+            "type": "text",
+            "text": "{\"tool_use_id\": \"call_b89e830605b6479bb0bc3a7b9c867e40\", \"type\": \"function_call\", \"call_id\": \"call_b89e830605b6479bb0bc3a7b9c867e40\", \"id\": \"fc_0547813fbfd3d115016b051dd942d087d0aaf0628145a6f1a3\"}"
+          },
+          {
+            "type": "text",
+            "text": "{\"tool_use_id\": \"call_c4fe4b577231404c80ea81338f4a3698\", \"type\": \"function_call\", \"call_id\": \"call_c4fe4b577231404c80ea81338f4a3698\", \"id\": \"fc_0547813fbfd3d115016b051dd989f087d0addf83ae9c6da901\"}"
+          }
+        ],
+        "fast-agent-provider-diagnostics": [
+          {
+            "type": "text",
+            "text": "{\"transport\": \"websocket\", \"stream_timing\": {\"events_received\": 13, \"first_event_wait_ms\": 252.78, \"max_inter_event_wait_ms\": 605.11, \"inter_event_waits_over_10s\": 0, \"timed_out\": false}, \"websocket_request_type\": \"response.create\", \"websocket_request_mode\": \"create\", \"websocket_turn_outcome\": \"fresh\", \"websocket_turn_metrics\": {\"total\": 1, \"fresh\": 1, \"reused\": 0, \"reconnected\": 0}, \"websocket_phase_ms\": {\"normalize_input\": 0.06, \"build_args\": 0.64, \"acquire_connection\": 847.91, \"plan_request\": 0.33, \"send_request\": 0.7, \"stream_total\": 1460.61, \"first_event\": 1116.34, \"total\": 2324.34}}"
+          }
+        ],
+        "fast-agent-responses-cache-state": [
+          {
+            "type": "text",
+            "text": "{\"model\":\"gpt-5.5\",\"key\":\"12d5d42d82ab44aa815cef84112a388a\",\"effort\":null,\"text_format\":null}"
+          }
+        ],
+        "fast-agent-timing": [
+          {
+            "type": "text",
+            "text": "{\"start_time\": 43967.662073833, \"end_time\": 43969.988823829, \"duration_ms\": 2326.75, \"ttft_ms\": 2318.08, \"time_to_response_ms\": 2318.08}"
+          }
+        ],
+        "fast-agent-usage": [
+          {
+            "type": "text",
+            "text": "{\"schema\": \"fast-agent.usage/v2\", \"provider_attempts\": [{\"provider\": \"responses\", \"upstream_provider\": null, \"usage_schema\": \"openai-responses\", \"model\": \"gpt-5.5\", \"prompt\": {\"total\": 490, \"uncached\": null, \"cache_read\": 0, \"cache_write\": 0, \"tool_use\": null}, \"completion\": {\"total\": 91, \"reasoning\": 13}, \"tool_calls\": 2, \"reasoning_effort\": \"medium\", \"requested_service_tier\": null, \"service_tier\": \"default\", \"cost_usd\": null, \"timestamp\": 1795497433.6103165, \"timing\": {\"duration_ms\": 2326.75, \"ttft_ms\": 2318.08, \"time_to_response_ms\": 2318.08}, \"raw_usage\": {\"input_tokens\": 490, \"input_tokens_details\": {\"cached_tokens\": 0, \"cache_write_tokens\": 0, \"cache_write_tokens_details\": {\"ttl_30m_tokens\": 0, \"ttl_12h_tokens\": 0}}, \"output_tokens\": 91, \"output_tokens_details\": {\"reasoning_tokens\": 13}, \"total_tokens\": 581}, \"context_tokens\": null, \"total\": 581}]}"
+          }
+        ]
+      },
+      "stop_reason": "toolUse",
+      "is_template": false,
+      "timestamp": "2026-11-24T05:17:13.611066Z"
+    },
+    {
+      "role": "user",
+      "content": [],
+      "tool_results": {
+        "call_b89e830605b6479bb0bc3a7b9c867e40": {
+          "_meta": {
+            "io.modelcontextprotocol/serverInfo": {
+              "name": "ThreatIntel",
+              "version": "4.2.4"
+            }
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Error: ABUSEIPDB_API_KEY environment variable is not set."
+            }
+          ],
+          "isError": false,
+          "resultType": "complete"
+        },
+        "call_c4fe4b577231404c80ea81338f4a3698": {
+          "_meta": {
+            "io.modelcontextprotocol/serverInfo": {
+              "name": "ThreatIntel",
+              "version": "4.2.4"
+            }
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ip\":\"118.25.6.39\",\"country\":\"China\",\"region\":\"Shanghai\",\"city\":\"Shanghai\",\"lat\":31.2222,\"lon\":121.4581,\"isp\":\"Shenzhen Tencent Computer Systems Company Limited\",\"org\":\"Tencent Cloud Computing (Beijing) Co., Ltd\",\"asn\":\"AS45090 Shenzhen Tencent Computer Systems Company Limited\"}"
+            }
+          ],
+          "structuredContent": {
+            "ip": "118.25.6.39",
+            "country": "China",
+            "region": "Shanghai",
+            "city": "Shanghai",
+            "lat": 31.2222,
+            "lon": 121.4581,
+            "isp": "Shenzhen Tencent Computer Systems Company Limited",
+            "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
+            "asn": "AS45090 Shenzhen Tencent Computer Systems Company Limited"
+          },
+          "isError": false,
+          "resultType": "complete"
+        }
+      },
+      "channels": {
+        "fast-agent-tool-timing": [
+          {
+            "type": "text",
+            "text": "{\"call_b89e830605b6479bb0bc3a7b9c867e40\": {\"timing_ms\": 46.97, \"transport_channel\": null}, \"call_c4fe4b577231404c80ea81338f4a3698\": {\"timing_ms\": 44.91, \"transport_channel\": null}}"
+          }
+        ]
+      },
+      "is_template": false,
+      "timestamp": "2026-11-24T05:17:13.723378Z"
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "**Verdict: SUSPICIOUS / inconclusive**\n\nI could not retrieve AbuseIPDB reputation data because the API key is not configured, so I do **not** have an abuse-confidence score or report count.\n\n**Observed context:**\n- **IP:** 118.25.6.39\n- **Country/City:** China, Shanghai\n- **ISP/ASN:** Shenzhen Tencent Computer Systems Company Limited — **AS45090**\n- **Org:** Tencent Cloud Computing (Beijing) Co., Ltd\n- **Hosting type:** Cloud provider infrastructure, which can be used for both legitimate and abusive activity.\n\n**Recommendation:**  \nDo **not** classify as definitively malicious based on geolocation alone. If this IP is contacting your environment unexpectedly, **monitor or temporarily restrict/block pending further reputation/log analysis**."
+        }
+      ],
+      "channels": {
+        "openai-reasoning-encrypted": [
+          {
+            "type": "text",
+            "text": "{\"schema\":\"fast-agent.openai-responses.reasoning-replay\",\"version\":1,\"item\":{\"type\":\"reasoning\",\"id\":\"rs_0547813fbfd3d115016b051dda3de887d0893818ab45ee13b9\",\"summary\":[],\"encrypted_content\":\"gAAAAABrBR3c9nnSnf3f1xjQ2ubboe6j69S0oUSL2F06ODclLuqEsqSizCluJnoUsGWoNZCBxBz491E8yz48Vxy5a5IucY9UPGw4tKQmDJsHmlhtaVzcA_4Zfszi9uVCRcr_8HQTKII01NuhwvIwN8ykV0BOJGlNuT3UgNzQpsnCdFa3CNcKCy1VkbKPYHkuXc-PKb1PCirSj6uOwimy7iCAPtzxE7mzWxGwNZQFiRJshXJn1ocglx1JpkhYSkrN0m7_fsrKb7s991JC6Ss7hXPS_kosfv8pF18mR3xlro5mkQgYLcHouSHU1Klhfboz2wl-mQAK1104kVpXHbU6qgMXabfVS8OB3R_Od8zc8_riDWnA349bkep0vy2-h5CkXw8iZv55dBqKl9wRP8cvO-mNrrrRQxrgDVjcu-Ur5xzRGYrIbeLl_VEmIf4o9BTGrOg-2bgxXYPlGDkNO8Kp69i7JrgsLCgTryz5e-e2UQ9laYpjdhi88I7yqm0wKKo7V8hwQ271kn8RAgPgbDGbCLro20C9tTehKkMTEM5AbtiAa7DrmXg5zmKg8kum7CTdjBICU9cMGDielvEhsG1J74Nt6VEo7lisQpFdd9nD0EVHfLwx9d84xgfRLiIW95uzBy3kR8GCGZ6YpwfiBRXNmdfgfz3-NC0d3SRdPCHu3D1LQ9nx6mf1DSQvZPCJzZwhdwFykTRV_x9E0_BHzx7RPwGFts2eWcDMmtWiKbd6pZPbZKzhzAM9qzPt0CNk1FreUuoNyRyOPrboqgEc6YRe-FxB2FDR48K_U4L4WJW0CX4a6iVZpBaHwRCUK4fwM2x0lGwEuT2V1I7UJbIZCdOXRqlU6TmLg3sCOq_rXyNPciF-LfaJqqlJ3i9XDCTn6HPrMjcOZPSUOnXyxmJs2QLkBKQA_tNztIcfkYtdk0ZDfLdv6X5YrqGDw37qJ2QL_YNiCMRTAVoSsyUv5amJShG_L-8ZSnoVEbfogA3VCJaPLOxO3jEdqKQUTo6y3giLGh7zvEiyh7QHo9FX_HSNoKm1iQ3pkJ5WaAZwT6Uu5tcAjXytv2aNpPcdrzeXqX6AYIhYXmj2bBwo4jQkOE7NZINLu6Y3r_sVmyRjUaRFVyzNc9uCLw7ck852Sl0-jAAi6UgdBEfkXJr_14HCOwX5kJ4eTqNr3iAul7qM-kdPfCLc2TPWjfYq_Oo-Ywys2AkkUgWTU-N48DM_Mdu9WCwi6qj4jN6uGwpDq29WUxLvC3RNSiAa4LyKQNOmo-PfY36A65JDfzgFroWuoSPTtZFbPiWlt8iI-NOF1j-bR7iIv-vMF5ev_sHswkvJoH7OSKgFbJ-exPojKST4KvA0ReDNvFig6i9ph8fz30I28JDcM3trkuV5RhGUIAa1DfOoPfJYBEipj-rzZKV5YHDabtXP31ySBrPoJv4wrw4CXYYlGAbju7u0JWcyJmGVe5T-spRk-v_Y4CUySM8xWSD1jkdBkOCrd2PhVHhD4ymlMwI4zS1Gnsjif2EYNKn-M6GBhq51Z_b61Z0TkMCCCHeXYEcVDWnHOMDMdU-doZDdTeN-oMsAa8gPqmrvbWR-bIpMP6nfND9zDklxUVhFHtKBjSVPhJQRS255xd0jDEucw73qGx7tBqjcYgIyDvp_bh_jluPjkt-yYEOJLwTb_GJS4fB51PsjkhCzKDODSke0zPm9VoKTpCXbEnfcHfcDHGscgQLG6v3vYbRxh-ee20K-0BrQHzEIiIugzVYo1jL8B5mkCj3Cp1M_NQ2Pw3Oz9fU-rSa0Fm2AOQqt1mHEUVYCE4f7I2jv6BaMk05fPHfJzqhVY2mQFAyCgmWB__eRz7oKUlJ9qpLIITKgLfVZSR_HWRmfcKOBf1SjJVLzztBc51IbNLn0INtdWjelEGaLS_p9gsilaASu6_Nh0PmtdEA8JWHgSWdXDfaOf9u3U-JzlGu1SkvM6qvUVUHnsHMpQ_vW27llY7_cSOCYHFDD0Oral4Kwtplvlrkb-Z8mu5YHQt0RC-WSEU63npJX6ln9DTj1w7TvOXxNDdgEHJ7G1CNpak5g5y7PPvRcAlmO7YQvuBPDUmfw-EXdfpw9y_G8E8IrXT6IEdrbukqEhPBu6fGAdmkUGsfuDumgrsq4kLjyyFJllNk5MKOSzC8abJBuTuZDiU1tg-oAETh4M9R-fZk4uASS3HtbfQDqiaGdVCinel7sycyt58fawxYqiecbtWsSKHuNPYXCWonaFAGCmhBbUx0OAYfvsb3wX81wgRSwz4InBoUlf50gS2181m3aA83p_x0I_LuvRiZoIoB8udDLnNJf6foYKJ5uLqSz-ohk0DSxMepOPu5fBPPo6gUATo-VUzyKBNl1nHffaz70VUp2vSTOycvbsU-2m1B_8AnLeYFjpzhQO9Pelc8KUPnl0tzxhZkNa5ySXGo1fS9xI0yl6iTOMt1bSfEMY-VWKD6PBU0PfpvcbaUc3njFH75iUE8_lSP2cp1maa0V7B0-ifYE-VKkw4iAwGDyl5f_NafH5AxBliZV_vJUPEslT6M1g46l_Zg9ElXu12hChOAT230BF466wZaXVrM1_W8HiixTQY7NLYxPCHQmFgreMX70R7vO4jpeTjLSLKu4Jj2k7qKDQ2QQ8lsPWuupiSNcjC_264__k97aCP0kpgkZVrdDdzpi6ewiTZBZML4gXcqaU-RbbTdEhKmkYAXGc_QKoYF9Z-C0wnVj1CIZtPw_m2Bvk1ay8AZfe0OVagb5otP6PHaLlvVm3vPtl6whW-ZtpBqaZ6XRnqV7nZGmAtLL_k50hz2ZSV-rD_vELfQuIq0t24o5PDxFPAQU9H5Y-8HU4IJXC7_jJCjEHfNzdvWd2DxKErJXwMvxrcUAWvAmN5WT-n_vdQYr_494OXSc1ASDXIjzBvpP6ce5ZxbR0ELo7LN7U3GXKPVryqa362RHkjeqlHWQQc-QdSI7pcmagjTjgB6Ra9lZ5eomys_VjbsqmpOgF27N96q8y6qhejqSBDAUBc8usD5EzwgNt6WHszC7mCuFtcwT_knwhHrpzLf5k5ZwOpkvOR8QdyD0WZybnD-SXRww5T4Fw2aVo5mZGrBci08r7sbgVmw4x1mc4n-trXCn_Bk2m2As-dxWXW6XaMjbkaDg7yp-9GkJpaoJllNXbNY-OKWAEw4V3YySd9Q9qjRotuSQRgfRoC-2Nj2C-FBLFf6g3EAxuko7nF-mCfQJeRk9fVZoGILcNG3qRqOcJKddupEKNC3sR7oltcf8KD4BihhHklmhyAnSN7samDuTXLaoZs9tQK_2gXWum5TYAGb3TKnTcEq3OF__lt1WfkDt8qrOj_HKQ_q2zHfdSUvr3edyTLQVa2h4lvzAfagWTfatMzKcB2XbKO_EKyJDRIdSFn_WZFpsPXCJAe_2Ax37xInkkz3Xdv1tvwLqBJPwjg5rqPguxlTaRmuseQoqS2bZLdlhgmCMZ_iqUcXlN81fIJaLVJ1yTg1mu41zpmYEMqOzYsVUp2eXfQIBkY4fxHt1YmYj5Hf2DAM_l0eke77VhL4lnhziR3RXZ8KE7PsgRPYDoIjQfmNjad2VMN67nEDu8TP0d54f84xuD6LXDif6Qy1dpnJrjmg5zCtTcNGbdaNj9cjWkuJ4U9p3Oj-IPx-KBQqHOnTvPyN1cqyCx0CAeubLgvTyNTmarJrZWPPla5-JrFc=\"}}"
+          }
+        ],
+        "openai-assistant-message-items": [
+          {
+            "type": "text",
+            "text": "{\"type\": \"message\", \"id\": \"msg_0547813fbfd3d115016b051ddc09b887d086cf579884c175d0\", \"role\": \"assistant\", \"status\": \"completed\", \"content\": [{\"type\": \"output_text\", \"text\": \"**Verdict: SUSPICIOUS / inconclusive**\\n\\nI could not retrieve AbuseIPDB reputation data because the API key is not configured, so I do **not** have an abuse-confidence score or report count.\\n\\n**Observed context:**\\n- **IP:** 118.25.6.39\\n- **Country/City:** China, Shanghai\\n- **ISP/ASN:** Shenzhen Tencent Computer Systems Company Limited \\u2014 **AS45090**\\n- **Org:** Tencent Cloud Computing (Beijing) Co., Ltd\\n- **Hosting type:** Cloud provider infrastructure, which can be used for both legitimate and abusive activity.\\n\\n**Recommendation:**  \\nDo **not** classify as definitively malicious based on geolocation alone. If this IP is contacting your environment unexpectedly, **monitor or temporarily restrict/block pending further reputation/log analysis**.\", \"annotations\": [], \"logprobs\": []}], \"phase\": \"final_answer\"}"
+          }
+        ],
+        "fast-agent-provider-diagnostics": [
+          {
+            "type": "text",
+            "text": "{\"transport\": \"websocket\", \"stream_timing\": {\"events_received\": 176, \"first_event_wait_ms\": 108.37, \"max_inter_event_wait_ms\": 1795.6, \"inter_event_waits_over_10s\": 0, \"timed_out\": false}, \"websocket_request_type\": \"response.create\", \"websocket_request_mode\": \"continuation\", \"websocket_turn_outcome\": \"reused\", \"websocket_turn_metrics\": {\"total\": 2, \"fresh\": 1, \"reused\": 1, \"reconnected\": 0}, \"websocket_phase_ms\": {\"normalize_input\": 0.05, \"build_args\": 0.56, \"acquire_connection\": 0.08, \"plan_request\": 0.48, \"send_request\": 0.53, \"stream_total\": 4611.05, \"first_event\": 122.15, \"total\": 4625.08}}"
+          }
+        ],
+        "fast-agent-responses-cache-state": [
+          {
+            "type": "text",
+            "text": "{\"model\":\"gpt-5.5\",\"key\":\"12d5d42d82ab44aa815cef84112a388a\",\"effort\":null,\"text_format\":null}"
+          }
+        ],
+        "fast-agent-timing": [
+          {
+            "type": "text",
+            "text": "{\"start_time\": 43970.104535104, \"end_time\": 43974.730818938, \"duration_ms\": 4626.28, \"ttft_ms\": 2332.24, \"time_to_response_ms\": 2332.24}"
+          }
+        ],
+        "fast-agent-usage": [
+          {
+            "type": "text",
+            "text": "{\"schema\": \"fast-agent.usage/v2\", \"provider_attempts\": [{\"provider\": \"responses\", \"upstream_provider\": null, \"usage_schema\": \"openai-responses\", \"model\": \"gpt-5.5\", \"prompt\": {\"total\": 703, \"uncached\": null, \"cache_read\": 0, \"cache_write\": 0, \"tool_use\": null}, \"completion\": {\"total\": 332, \"reasoning\": 160}, \"tool_calls\": 0, \"reasoning_effort\": \"medium\", \"requested_service_tier\": null, \"service_tier\": \"default\", \"cost_usd\": null, \"timestamp\": 1795497438.352437, \"timing\": {\"duration_ms\": 4626.28, \"ttft_ms\": 2332.24, \"time_to_response_ms\": 2332.24}, \"raw_usage\": {\"input_tokens\": 703, \"input_tokens_details\": {\"cached_tokens\": 0, \"cache_write_tokens\": 0, \"cache_write_tokens_details\": {\"ttl_30m_tokens\": 0, \"ttl_12h_tokens\": 0}}, \"output_tokens\": 332, \"output_tokens_details\": {\"reasoning_tokens\": 160}, \"total_tokens\": 1035}, \"context_tokens\": null, \"total\": 1035}]}"
+          }
+        ]
+      },
+      "stop_reason": "endTurn",
+      "phase": "final_answer",
+      "is_template": false,
+      "timestamp": "2026-11-24T05:17:18.353113Z"
+    }
+  ]
+}

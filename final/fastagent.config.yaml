@@ -1,0 +1,7 @@
+mcp:
+  servers:
+    threat_intel:
+      command: "uv"
+      args: ["run", "threat_intel_server.py"]
+      env:
+        ABUSEIPDB_API_KEY: 30df876c7045db3fb1c669754095f44da55e39cb423c7017f7bd7fb27828c77ded86c8f9513c6faa
